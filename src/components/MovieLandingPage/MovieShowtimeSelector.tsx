@@ -2094,21 +2094,6 @@ export default function MovieShowtimeSelector({ movieIdOrSlug, movie, onSelectSh
                 Clear Filters
               </button>
             ) : null}
-            {availableDates.length > 0 && (
-              <div className="pt-2 flex flex-wrap items-center justify-center gap-2">
-                <span className="text-xs text-[#6B7280]">Shows available on:</span>
-                {availableDates.map((dStr) => (
-                  <button
-                    key={dStr}
-                    type="button"
-                    onClick={() => setSelectedDate(dStr)}
-                    className="px-3 py-1.5 rounded-lg bg-[#F5F5F5] hover:bg-[#EFEFEF] text-[#111111] text-xs font-bold border border-[#E5E5E5] cursor-pointer"
-                  >
-                    {formatDateCustomer(dStr)}
-                  </button>
-                ))}
-              </div>
-            )}
           </div>
         ) : (
           <>

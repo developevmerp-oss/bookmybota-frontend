@@ -376,7 +376,7 @@ export default function CustomerWishlistPage() {
                   className="adaptive-card-row--dining"
                 >
                   {restaurants.map((r) => (
-                    <DiningRestaurantCardOption2 key={r.id} place={r} />
+                    <DiningRestaurantCardOption2 key={r.id} place={r} railCompact />
                   ))}
                 </AdaptiveCardRow>
                 <RailPagerNav
